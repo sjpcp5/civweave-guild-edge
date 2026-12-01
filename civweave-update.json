@@ -1,0 +1,14 @@
+{
+  "schema": "civweave.guild-partner-release-relay.v1",
+  "mode": "partner-relay",
+  "automaticCentralUpstream": false,
+  "releaseManifestSchema": "civweave.guild-release-manifest.v1",
+  "trustBundleSchema": "civweave.release-trust-bundle.v1",
+  "releaseCurrentPath": "/api/civweave-release/current",
+  "releaseAssetPath": "/api/civweave-release/asset",
+  "releaseImportPath": "/api/civweave-release/import",
+  "releaseRelayPath": "/api/civweave-release/relay",
+  "trustBundlePath": "/api/civweave-trust/bundle",
+  "trustImportPath": "/api/civweave-trust/import",
+  "notes": "A Guild receives signed application releases and signed trust statements from any trusted partner or partner Guild. No repository, root server, canonical key endpoint, channel, or scheduler is an update authority."
+}
